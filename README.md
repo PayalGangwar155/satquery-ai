@@ -148,11 +148,6 @@ uvicorn main:app --reload
 - More detailed geospatial insights.
 - Support for larger-scale remote sensing datasets.
 
-##  Team HackHive
-
-Developed as part of **Smart India Hackathon 2026**.
-
-
 
 ##  Project Information
 
