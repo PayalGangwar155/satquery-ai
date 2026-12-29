@@ -5,10 +5,6 @@
 
 The platform focuses on multimodal satellite imagery, including **Optical, Multispectral, SAR, and Multitemporal data**, enabling users to explore satellite observations through natural language queries.
 
-> **SIH 2026 | Problem Statement ID: SIH26167**  
-> **Team: HackHive**  
-> **Status: Developing**
-
 ---
 
 ##  Problem Statement
@@ -156,11 +152,7 @@ uvicorn main:app --reload
 
 Developed as part of **Smart India Hackathon 2026**.
 
-**Team Members:**
-- Payal Gangwar – Team Lead
-- Kanal Pandey
-- Anushka Mishra
-- Naman Rana
+
 
 ##  Project Information
 
