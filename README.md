@@ -1,4 +1,4 @@
-# 🛰️ SatQuery AI
+#  SatQuery AI
 ### AI-Powered Multimodal Remote Sensing Assistant
 
 **SatQuery AI** is an AI-powered remote sensing platform designed to make satellite imagery analysis easier through natural language interaction. It aims to help users query, understand, and analyze complex geospatial data using a Vision-Language Model (VLM).
@@ -11,7 +11,7 @@ The platform focuses on multimodal satellite imagery, including **Optical, Multi
 
 ---
 
-## 🌍 Problem Statement
+##  Problem Statement
 
 Satellite imagery contains valuable information for agriculture, disaster management, environmental monitoring, urban planning, and other geospatial applications.
 
@@ -19,7 +19,7 @@ However, analyzing different types of satellite imagery often requires specializ
 
 SatQuery AI aims to simplify this process by introducing a natural-language interface powered by AI, making remote sensing analysis more accessible and interactive.
 
-## 💡 Our Solution
+##  Our Solution
 
 SatQuery AI combines geospatial visualization with AI-powered image understanding to provide an intuitive satellite data analysis experience.
 
@@ -31,7 +31,7 @@ The proposed system focuses on:
 - Interactive geospatial visualization.
 - AI-assisted interpretation of satellite observations.
 
-## ✨ Key Features
+##  Key Features
 
 - **Natural Language Interaction:** Explore satellite imagery using text-based queries.
 - **Multimodal Image Understanding:** Designed to work with different satellite imagery modalities.
@@ -39,7 +39,7 @@ The proposed system focuses on:
 - **Geospatial Visualization:** Interactive map-based exploration.
 - **AI-Powered Insights:** Vision-Language Model-based interpretation of remote sensing imagery.
 
-## 🧠 Technology Stack
+## Technology Stack
 
 | Component | Technologies |
 |---|---|
@@ -50,7 +50,7 @@ The proposed system focuses on:
 | Data Domain | Remote Sensing, Satellite Imagery |
 | Deployment | Vercel, Render |
 
-## 🏗️ System Architecture
+##  System Architecture
 
 The proposed workflow:
 
@@ -60,7 +60,7 @@ The proposed workflow:
 4. **Result Generation:** The system generates an interpretation of the satellite observations.
 5. **Visualization:** Results are presented through an interactive map-based interface.
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```text
 SatQuery-AI/
@@ -82,7 +82,7 @@ SatQuery-AI/
 
 *Note: Update this structure to match the actual repository files.*
 
-## ⚙️ Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -144,7 +144,7 @@ uvicorn main:app --reload
 - Land-use and land-cover monitoring
 - Satellite image interpretation
 
-## 🚀 Future Scope
+##  Future Scope
 
 - Integration of additional satellite data sources.
 - Improved multimodal Vision-Language Model capabilities.
@@ -152,7 +152,7 @@ uvicorn main:app --reload
 - More detailed geospatial insights.
 - Support for larger-scale remote sensing datasets.
 
-## 👥 Team HackHive
+##  Team HackHive
 
 Developed as part of **Smart India Hackathon 2026**.
 
@@ -162,7 +162,7 @@ Developed as part of **Smart India Hackathon 2026**.
 - Anushka Mishra
 - Naman Rana
 
-## 📌 Project Information
+##  Project Information
 
 | Detail | Information |
 |---|---|
