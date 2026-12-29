@@ -135,7 +135,7 @@ uvicorn main:app --reload
 
 *Adjust the setup commands if your actual entry-point files or directory names differ.*
 
-## 🎯 Applications
+##  Applications
 
 - Agricultural monitoring
 - Environmental change detection
